@@ -2,6 +2,8 @@
 
 Glass Desk is a lightweight Windows desktop dashboard built with WPF. It provides separate, movable glass-style widgets for a clock, calendar, tasks, focus timer, water tracking, weather, notes, countdowns, and a local photo.
 
+![Glass Desk running on Windows](docs/screenshots/glass-desk-desktop.png)
+
 ## Privacy at a glance
 
 - No account, advertising, analytics, telemetry, or API key is used.
