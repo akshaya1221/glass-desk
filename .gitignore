@@ -1,0 +1,29 @@
+# Build output
+bin/
+obj/
+artifacts/
+*.exe
+*.dll
+*.pdb
+
+# User and IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Glass Desk runtime data
+glass-settings.json
+glass-settings.json.tmp
+glass-*-test-*.json
+glass-*-self-test.txt
+glass-*-startup.txt
+glass-*-test.png
+
+# Local environment and secret files
+.env
+.env.*
+!.env.example
+*.pfx
+*.snk
+*.key
